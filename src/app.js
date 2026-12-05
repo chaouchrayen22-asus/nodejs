@@ -10,4 +10,7 @@ res.send(greet(req.params.name))
 app.get('/health', (req, res) => {
 res.json({ status: 'ok' })
 })
+app.get('/test', (req, res) => {
+res.json({ status: ' test ok' })
+})
 module.exports = app
